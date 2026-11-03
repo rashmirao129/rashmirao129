@@ -60,6 +60,7 @@
 ![Computer Networking](https://img.shields.io/badge/Computer_Networking-blue?style=flat)
 ![Android Development](https://img.shields.io/badge/Android_Development-green?style=flat&logo=android)
 ![Web Development](https://img.shields.io/badge/Web_Development-orange?style=flat)
+![LLMs](https://img.shields.io/badge/LLMs-Large_Language_Models-purple?style=flat)
 ### 💼 Work Experience
 - 🏥 **Oracle Cerner** — Software Developer 1 (Dec 2024 – Jul 2025)
 - 💡 **Philips Innovation Campus** — Software Engineer (Sep 2022 – Apr 2024)
