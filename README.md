@@ -60,6 +60,7 @@
 ![Computer Networking](https://img.shields.io/badge/Computer_Networking-blue?style=flat)
 ![Android Development](https://img.shields.io/badge/Android_Development-green?style=flat&logo=android)
 ![Web Development](https://img.shields.io/badge/Web_Development-orange?style=flat)
+![Generative AI](https://img.shields.io/badge/Generative_AI-blueviolet?style=flat)
 ![LLMs](https://img.shields.io/badge/LLMs-Large_Language_Models-purple?style=flat)
 ### 💼 Work Experience
 - 🏥 **Oracle Cerner** — Software Developer 1 (Dec 2024 – Jul 2025)
